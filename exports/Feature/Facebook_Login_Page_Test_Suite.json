@@ -1,0 +1,115 @@
+{
+  "test_suite_name": "Facebook Login Page Test Suite",
+  "test_cases": [
+    {
+      "id": "TC-001",
+      "title": "Valid Email and Password",
+      "priority": "High",
+      "preconditions": "User must be logged in to the Facebook application.",
+      "steps": [
+        "1. Enter a valid email address in the 'Email or Phone' field.",
+        "2. Enter a valid password in the 'Password' field.",
+        "3. Click on the 'Log In' button."
+      ],
+      "expected_result": "The user should be successfully logged in to their Facebook account.",
+      "type": "Positive"
+    },
+    {
+      "id": "TC-002",
+      "title": "Invalid Email and Password",
+      "priority": "High",
+      "preconditions": "User must be logged in to the Facebook application.",
+      "steps": [
+        "1. Enter an invalid email address in the 'Email or Phone' field.",
+        "2. Enter a valid password in the 'Password' field.",
+        "3. Click on the 'Log In' button."
+      ],
+      "expected_result": "The user should not be able to log in with an invalid email and password.",
+      "type": "Negative"
+    },
+    {
+      "id": "TC-003",
+      "title": "Facebook Login without Email/Phone",
+      "priority": "Medium",
+      "preconditions": "User must have a Facebook account linked to the application.",
+      "steps": [
+        "1. Click on the 'Log In with Facebook' button.",
+        "2. Select the correct Facebook profile to log in from."
+      ],
+      "expected_result": "The user should be able to log in using their Facebook credentials.",
+      "type": "Positive"
+    },
+    {
+      "id": "TC-004",
+      "title": "Facebook Login without Password",
+      "priority": "Medium",
+      "preconditions": "User must have a Facebook account linked to the application.",
+      "steps": [
+        "1. Click on the 'Log In with Facebook' button.",
+        "2. Select the correct Facebook profile to log in from."
+      ],
+      "expected_result": "The user should not be able to log in without entering their password.",
+      "type": "Negative"
+    },
+    {
+      "id": "TC-005",
+      "title": "Facebook Login with Non-Existent Email",
+      "priority": "Low",
+      "preconditions": "User must have a Facebook account linked to the application.",
+      "steps": [
+        "1. Enter an invalid email address in the 'Email or Phone' field.",
+        "2. Click on the 'Log In' button."
+      ],
+      "expected_result": "The user should receive an error message indicating that the email is not found.",
+      "type": "Edge"
+    },
+    {
+      "id": "TC-006",
+      "title": "Facebook Login with Empty Fields",
+      "priority": "Medium",
+      "preconditions": "User must have a Facebook account linked to the application.",
+      "steps": [
+        "1. Leave both fields empty and click on 'Log In'."
+      ],
+      "expected_result": "The user should receive an error message indicating that the email or password field cannot be left blank.",
+      "type": "Negative"
+    },
+    {
+      "id": "TC-007",
+      "title": "Facebook Login with Valid Credentials but No Account Linked",
+      "priority": "Low",
+      "preconditions": "",
+      "steps": [
+        "1. Enter a valid email address in the 'Email or Phone' field.",
+        "2. Enter a valid password in the 'Password' field.",
+        "3. Click on the 'Log In' button."
+      ],
+      "expected_result": "The user should be prompted to create an account.",
+      "type": "Edge"
+    },
+    {
+      "id": "TC-008",
+      "title": "Facebook Login with Password Forgotten",
+      "priority": "Medium",
+      "preconditions": "User must have a Facebook account linked to the application.",
+      "steps": [
+        "1. Click on the 'Forgot Account' link.",
+        "2. Enter their email address in the field and click 'Request New Password'."
+      ],
+      "expected_result": "The user should receive an email with instructions on how to reset their password.",
+      "type": "Positive"
+    },
+    {
+      "id": "TC-009",
+      "title": "Facebook Login with Two-Factor Authentication Enabled",
+      "priority": "Low",
+      "preconditions": "",
+      "steps": [
+        "1. Enable two-factor authentication for the user's account.",
+        "2. The user attempts to log in using their normal credentials."
+      ],
+      "expected_result": "The user should receive a prompt requiring them to authenticate with an additional factor.",
+      "type": "Edge"
+    }
+  ]
+}
